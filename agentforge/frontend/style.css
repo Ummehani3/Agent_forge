@@ -1,0 +1,138 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #10131c;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.app {
+    width: 100%;
+    max-width: 800px;
+    height: 85vh;
+    background: #1b2030;
+    border: 1px solid #30384d;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.header {
+    text-align: center;
+    padding: 22px;
+    background: #252c40;
+    border-bottom: 1px solid #30384d;
+}
+
+.header h1 {
+    color: #8b9cff;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: #b5bdd0;
+    font-size: 14px;
+}
+
+.chat-box {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.message {
+    padding: 12px 16px;
+    border-radius: 12px;
+    max-width: 85%;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.bot {
+    background: #303950;
+    align-self: flex-start;
+}
+
+.user {
+    background: #5368d8;
+    align-self: flex-end;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+    padding: 16px;
+    background: #252c40;
+}
+
+.input-area input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #414b66;
+    border-radius: 8px;
+    outline: none;
+    background: #151a28;
+    color: white;
+    font-size: 15px;
+}
+
+button {
+    border: none;
+    border-radius: 8px;
+    padding: 12px 16px;
+    background: #687cf0;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #5065db;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    color: #8993aa;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 0;
+    }
+
+    .app {
+        height: 100vh;
+        border-radius: 0;
+    }
+
+    .input-area {
+        padding: 10px;
+        gap: 6px;
+    }
+
+    button {
+        padding: 12px;
+    }
+}
